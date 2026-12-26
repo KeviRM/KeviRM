@@ -123,7 +123,7 @@ Abordo los retos técnicos con un enfoque lógico y estructurado, desarrollando 
 
 * **Destacado:** Dos modos de juego: modo libre con explicaciones guiadas por un asistente virtual (*ChibiAI*) y modo competitivo (*Vs Dr. IA*), donde el jugador compite contra un oponente controlado por IA para ensamblar el cuerpo correctamente.
 * **Tech Stack:** `Unity 3D` `C#` `XR Interaction Toolkit` `Blender`
-* **Enlaces:** [▶️ Ver Gameplay V.1](https://drive.google.com/drive/folders/11IDhqGLHO-RhlCNWqp5o_PGgnLnoj7E2?usp=drive_link)
+* **Enlaces:** [▶️ Ver Demos, Capturas y Documentación](https://drive.google.com/drive/folders/11IDhqGLHO-RhlCNWqp5o_PGgnLnoj7E2?usp=drive_lin)
 
 ![Demo VirtualBody VR](assets/VirtualBody.gif)
 
