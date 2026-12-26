@@ -138,7 +138,7 @@ Abordo los retos técnicos con un enfoque lógico y estructurado, desarrollando 
 * **Tech Stack:** `Unity` `Vuforia` `C#` `Blender`
 * **Enlaces:** [📱 Descargar APK](https://drive.google.com/file/d/16ptNlUZJ-sCoVsej073Mj3vXnAy7lviD/view)
 
-![Demo AR Feria Geek App](assets/feria_geek.png)
+![Demo AR Feria Geek App](assets/FeriaGeek.png)
 
 ---
 
