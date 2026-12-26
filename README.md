@@ -125,7 +125,7 @@ Abordo los retos técnicos con un enfoque lógico y estructurado, desarrollando 
 * **Tech Stack:** `Unity 3D` `C#` `XR Interaction Toolkit` `Blender`
 * **Enlaces:** [▶️ Ver Gameplay V.1](https://drive.google.com/drive/folders/11IDhqGLHO-RhlCNWqp5o_PGgnLnoj7E2?usp=drive_link)
 
-![Demo VirtualBody VR](assets/virtualbody.png)
+![Demo VirtualBody VR](assets/VirtualBody.gif)
 
 ---
 
